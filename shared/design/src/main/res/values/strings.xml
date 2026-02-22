@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">test-task-effective-mobile</string>
+
+    <string name="pattern_amount">"%1$s ₽"</string>
+
+    <string name="hint_example_gmail_com">example@gmail.com</string>
+    <string name="hint_password">Введите пароль</string>
+    <string name="hint_search_courses">Search courses...</string>
+
+    <string name="title_password">Пароль</string>
+    <string name="title_favorite">Избранное</string>
+    <string name="title_login">Вход</string>
+    <string name="title_email">Email</string>
+
+    <string name="tag_registration">registration</string>
+    <string name="tag_password">password</string>
+
+    <string name="error_massage">Какие-то неполадки. Увы</string>
+    <string name="error_title">Ошибка</string>
+    <string name="error_try_again">Попробовать снова</string>
+
+    <string name="body_in_development">Этот экран не реализован</string>
+    <string name="body_registration_two">Регистрация</string>
+    <string name="body_empty_list">Список пуст.</string>
+    <string name="body_registration_one">"Нету аккаунта? "</string>
+
+    <string name="label_more_details">Подробнее</string>
+    <string name="label_sort">По дате добавления</string>
+    <string name="label_forgot_password">Забыл пароль</string>
+    <string name="label_login">Вход</string>
+    <string name="label_main">Главная</string>
+    <string name="label_favorite">Избранное</string>
+    <string name="label_profile">Аккаунт</string>
+
+    <string name="content_description_more_details">Подробнее</string>
+    <string name="content_description_main_page_navigation">Перейти на главную</string>
+    <string name="content_description_favorite_page_navigation">Перейти в избранное</string>
+    <string name="content_description_profile_page_navigation">Перейти в профиль</string>
+    <string name="content_description_course_description">Изображение курса</string>
+    <string name="content_description_insert_favorite">Добавить в избранное</string>
+    <string name="content_description_sort">Отсортировать по дате добавления</string>
+    <string name="content_description_filter">Фильтр</string>
+    <string name="content_description_search">Поиск</string>
+    <string name="content_description_vk_navigation">Перейти в VK</string>
+    <string name="content_description_ok_navigation">перейти в OK</string>
+    <string name="content_description_rate">рейтинг</string>
+</resources>

@@ -1,11 +1,11 @@
 package com.pogreb.test_task_effective_mobile.app.di
 
 import android.content.Context
+import com.pogreb.authorization.di.AuthorizationComponent
+import com.pogreb.courses.di.CoursesComponent
+import com.pogreb.favorite.di.FavoriteComponent
+import com.pogreb.profile.di.ProfileComponent
 import com.pogreb.test_task_effective_mobile.app.ui.MainActivity
-import com.pogreb.test_task_effective_mobile.feature.authorization.di.AuthorizationComponent
-import com.pogreb.test_task_effective_mobile.feature.courses.di.CoursesComponent
-import com.pogreb.test_task_effective_mobile.feature.favorites.di.FavoriteComponent
-import com.pogreb.test_task_effective_mobile.feature.profile.di.ProfileComponent
 import dagger.BindsInstance
 import dagger.Component
 import javax.inject.Singleton

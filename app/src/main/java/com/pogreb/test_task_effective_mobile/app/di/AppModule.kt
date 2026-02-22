@@ -1,7 +1,6 @@
 package com.pogreb.test_task_effective_mobile.app.di
 
-import com.pogreb.test_task_effective_mobile.core.di.CoreModule
-import com.pogreb.test_task_effective_mobile.core.network.NetworkModule
+import com.pogreb.core.di.CoreModule
 import dagger.Module
 
 @Module(

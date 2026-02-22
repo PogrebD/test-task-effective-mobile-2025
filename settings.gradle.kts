@@ -21,4 +21,9 @@ dependencyResolutionManagement {
 
 rootProject.name = "test-task-effective-mobile"
 include(":app")
- 
+include(":feature:courses")
+include(":feature:profile")
+include(":feature:favorite")
+include(":feature:authorization")
+include(":shared:design")
+include(":core")

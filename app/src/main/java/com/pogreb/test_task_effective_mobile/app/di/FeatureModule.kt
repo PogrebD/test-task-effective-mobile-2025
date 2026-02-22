@@ -1,13 +1,13 @@
 package com.pogreb.test_task_effective_mobile.app.di
 
-import com.pogreb.test_task_effective_mobile.feature.authorization.di.AuthorizationComponent
-import com.pogreb.test_task_effective_mobile.feature.authorization.di.DaggerAuthorizationComponent
-import com.pogreb.test_task_effective_mobile.feature.courses.di.CoursesComponent
-import com.pogreb.test_task_effective_mobile.feature.courses.di.DaggerCoursesComponent
-import com.pogreb.test_task_effective_mobile.feature.favorites.di.DaggerFavoriteComponent
-import com.pogreb.test_task_effective_mobile.feature.favorites.di.FavoriteComponent
-import com.pogreb.test_task_effective_mobile.feature.profile.di.DaggerProfileComponent
-import com.pogreb.test_task_effective_mobile.feature.profile.di.ProfileComponent
+import com.pogreb.authorization.di.AuthorizationComponent
+import com.pogreb.authorization.di.DaggerAuthorizationComponent
+import com.pogreb.courses.di.CoursesComponent
+import com.pogreb.courses.di.DaggerCoursesComponent
+import com.pogreb.favorite.di.DaggerFavoriteComponent
+import com.pogreb.favorite.di.FavoriteComponent
+import com.pogreb.profile.di.DaggerProfileComponent
+import com.pogreb.profile.di.ProfileComponent
 import dagger.Module
 import dagger.Provides
 

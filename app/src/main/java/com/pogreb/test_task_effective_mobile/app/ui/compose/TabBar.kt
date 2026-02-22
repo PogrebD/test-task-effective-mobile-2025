@@ -17,13 +17,14 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.painter.Painter
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.pogreb.test_task_effective_mobile.R
-import com.pogreb.test_task_effective_mobile.shared.theme.AppTheme
+import com.pogreb.design.R
+import com.pogreb.design.theme.AppTheme
 
 @Composable
-fun TabBar(
+internal fun TabBar(
     activeTab: ActiveTab,
     activeTabBar: Boolean,
     onCoursesPageClick: () -> Unit,
@@ -33,7 +34,7 @@ fun TabBar(
     if (activeTabBar) {
         HorizontalDivider(
             thickness = 1.dp,
-            color = MaterialTheme.colorScheme.outline
+            color = MaterialTheme.colorScheme.outline,
         )
 
         Row(
@@ -50,24 +51,24 @@ fun TabBar(
             PageNavigationElement(
                 onElementClick = onCoursesPageClick,
                 color = getElementColor(activeTab, ActiveTab.COURSES),
-                text = "Главная",
-                contentDescriptor = "Перейти на главную",
+                text = stringResource(R.string.label_main),
+                contentDescriptor = stringResource(R.string.content_description_main_page_navigation),
                 icon = painterResource(R.drawable.home_menu_element),
             )
 
             PageNavigationElement(
                 onElementClick = onFavoritePageClick,
                 color = getElementColor(activeTab, ActiveTab.FAVORITE),
-                text = "Избранное",
-                contentDescriptor = "Перейти в избранное",
+                text = stringResource(R.string.label_favorite),
+                contentDescriptor = stringResource(R.string.content_description_favorite_page_navigation),
                 icon = painterResource(R.drawable.bookmark_menu_element),
             )
 
             PageNavigationElement(
                 onElementClick = onProfilePageClick,
                 color = getElementColor(activeTab, ActiveTab.PROFILE),
-                text = "Аккаунт",
-                contentDescriptor = "Перейти в профиль",
+                text = stringResource(R.string.label_profile),
+                contentDescriptor = stringResource(R.string.content_description_profile_page_navigation),
                 icon = painterResource(R.drawable.profile_menu_element),
             )
         }
@@ -81,7 +82,7 @@ private fun PageNavigationElement(
     color: Color,
     text: String,
     contentDescriptor: String,
-    icon: Painter
+    icon: Painter,
 ) {
     Column(
         modifier = Modifier
@@ -89,7 +90,7 @@ private fun PageNavigationElement(
             .clickable(
                 onClick = onElementClick
             ),
-        horizontalAlignment = Alignment.CenterHorizontally
+        horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         Icon(
             painter = icon,
@@ -107,14 +108,14 @@ private fun PageNavigationElement(
 @Composable
 private fun getElementColor(
     activeTab: ActiveTab,
-    type: ActiveTab
+    type: ActiveTab,
 ): Color =
     if (activeTab == type)
         MaterialTheme.colorScheme.primary
     else
         MaterialTheme.colorScheme.onSurface
 
-enum class ActiveTab {
+internal enum class ActiveTab {
     COURSES, FAVORITE, PROFILE
 }
 

@@ -44,6 +44,15 @@ android {
 
 dependencies {
 
+    implementation(project(":feature:authorization"))
+    implementation(project(":feature:courses"))
+    implementation(project(":feature:profile"))
+    implementation(project(":feature:favorite"))
+
+    implementation(project(":core"))
+
+    implementation(project(":shared:design"))
+
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
     implementation(libs.androidx.lifecycle.runtime.ktx)
